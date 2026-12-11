@@ -7,7 +7,7 @@ Based in Spain, splitting my time with Argentina.
 ### Projects
 - **Bulto** — Barter app for food bundles in Argentina, building it with Lovable. 🚧
 - **ChickenAI** — AI recipe app, designed during my UX/UI course.
-- **Coming soon** — **Te Quiero Cakes** — Website for a friend's pastry business.
+- **Coming soon** — **Te Quiero Cakes** — Website.
 
 ### Connect with me
 - LinkedIn: https://www.linkedin.com/in/micaela-gomez-zanini-2286b02a1/
@@ -22,7 +22,7 @@ Estoy en España, con la idea de dividir mi tiempo con Argentina.
 ### Proyectos
 - **Bulto** — App de trueques de bultos de alimentos en Argentina, la estoy haciendo con Lovable. 🚧
 - **ChickenAI** — App de recetas con IA, diseñada en mi curso de UX/UI.
-- **Próximamente** — **Te Quiero Cakes** — Página web para el emprendimiento de pastelería de una amiga.
+- **Próximamente** — **Te Quiero Cakes** — Página web.
 
 ### Conectemos
 - LinkedIn: https://www.linkedin.com/in/micaela-gomez-zanini-2286b02a1/
