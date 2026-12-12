@@ -4,7 +4,7 @@ I design clear, simple and user-friendly experiences for web and apps, using Fig
 I'm looking for remote or hybrid opportunities, from home or a coworking space.
 Based in Spain, splitting my time with Argentina.
 
-**Figma · UX research · Usability testing · Information architecture · Wireframing · UI design**
+**Figma · Lovable · UX research · Usability testing · Information architecture · Wireframing · UI design**
 
 ### Projects
 - **Bulto** — Barter app for food bundles in Argentina, building it with Lovable. 🚧
@@ -49,7 +49,7 @@ Diseño experiencias claras, simples y pensadas para las personas, para web y ap
 Busco trabajo remoto o híbrido, desde casa o un coworking.
 Estoy en España, con la idea de dividir mi tiempo con Argentina.
 
-**Figma · Investigación UX · Pruebas de usabilidad · Arquitectura de la información · Wireframes · Diseño UI**
+**Figma · Lovable · Investigación UX · Pruebas de usabilidad · Arquitectura de la información · Wireframes · Diseño UI**
 
 ### Proyectos
 - **Bulto** — App de trueques de bultos de alimentos en Argentina, la estoy haciendo con Lovable. 🚧
