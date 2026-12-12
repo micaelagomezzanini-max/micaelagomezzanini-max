@@ -1,6 +1,6 @@
 👋 Hi, I'm Mica
 UX/UI Designer trained at Coder House.
-I design clear, simple and user-friendly experiences for web and apps, using Figma.
+I design clear, simple and user-friendly experiences for web and apps, using Figma, and I build and test app prototypes with AI tools like Lovable. I'm learning to combine design with AI through real projects.
 I'm looking for remote or hybrid opportunities, from home or a coworking space.
 Based in Spain, splitting my time with Argentina.
 
@@ -45,7 +45,7 @@ Rewrite the dishes-count wording so it cannot be misread, make pantry actions cl
 ---
 👋 Hola, soy Mica
 Diseñadora UX/UI formada en Coder House.
-Diseño experiencias claras, simples y pensadas para las personas, para web y apps, con Figma.
+Diseño experiencias claras, simples y pensadas para las personas, para web y apps, con Figma, y construyo y pruebo prototipos de apps con herramientas de IA como Lovable. Estoy aprendiendo a fusionar diseño con IA con proyectos reales.
 Busco trabajo remoto o híbrido, desde casa o un coworking.
 Estoy en España, con la idea de dividir mi tiempo con Argentina.
 
