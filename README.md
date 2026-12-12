@@ -26,7 +26,7 @@ Desk research on food waste, benchmarking of SuperCook, Tasty and Cookpad, revie
 Point of view, MVP definition, card sorting, information architecture and user flow, low- and mid-fidelity wireframes, heuristic evaluation, moodboard, brand and colours, UX kit, typography and contrast checks.
 
 **About the AI**
-The concept is generating recipe suggestions from the ingredients available at home, with voice input planned for a 2.0 version. This prototype focuses on the UX flow and interface, not on a trained model.
+The AI searches for recipes across different websites based on the ingredients you have at home, and suggests what you can cook with them. Voice input is planned for a 2.0 version. This prototype focuses on the UX flow and interface.
 
 **Usability testing**
 5 users tested 3 tasks: setting up their profile and preferences, adding at least 4 foods to "Mi despensa", and finding a recipe in under 20 minutes with ingredients close to expiring. All 5 completed the tasks. The main finding was confusion with the text about how many dishes could be cooked with their ingredients, plus unclear actions in the pantry and bottom navigation.
@@ -71,7 +71,7 @@ Investigación sobre desperdicio de alimentos, benchmarking de SuperCook, Tasty 
 Punto de vista, definición del MVP, card sorting, arquitectura de la información y userflow, wireframes en baja y media fidelidad, evaluación heurística, moodboard, marca y colores, UX kit, tipografía y comprobación de contraste.
 
 **Sobre la IA**
-El concepto es generar sugerencias de recetas desde los ingredientes disponibles en casa, con entrada por voz pensada para una versión 2.0. Este prototipo se centra en el flujo UX y la interfaz, no en un modelo entrenado.
+La IA busca recetas en distintas webs según los ingredientes que tenés en casa, y te sugiere qué podés cocinar con ellos. La entrada por voz está pensada para una versión 2.0. Este prototipo se centra en el flujo UX y la interfaz.
 
 **Pruebas de usabilidad**
 5 usuarios probaron 3 tareas: configurar su perfil y preferencias, agregar al menos 4 alimentos a "Mi despensa" y encontrar una receta en menos de 20 minutos con ingredientes por vencer. Los 5 completaron las tareas. El hallazgo principal fue la confusión con el texto sobre cuántos platos se podían cocinar con sus ingredientes, además de acciones poco claras en la despensa y en la navegación inferior.
